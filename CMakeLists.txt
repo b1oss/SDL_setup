@@ -1,5 +1,6 @@
 # Git clone
 # 
+# Create src and include folders -> mkdir src include
 # git clone https://github.com/libsdl-org/SDL.git thirdparty/SDL
 # git clone --recurse-submodules https://github.com/libsdl-org/SDL_mixer.git thirdparty/SDL_mixer
 # git clone --recurse-submodules https://github.com/libsdl-org/SDL_ttf.git thirdparty/SDL_ttf
