@@ -1,8 +1,9 @@
 # Git clone
 # 
-# git clone https://github.com/libsdl-org/SDL.git vendored/SDL
-# git clone --recurse-submodules https://github.com/libsdl-org/SDL_mixer.git vendored/SDL_mixer
-# git clone --recurse-submodules https://github.com/libsdl-org/SDL_ttf.git vendored/SDL_ttf
+# git clone https://github.com/libsdl-org/SDL.git thirdparty/SDL
+# git clone --recurse-submodules https://github.com/libsdl-org/SDL_mixer.git thirdparty/SDL_mixer
+# git clone --recurse-submodules https://github.com/libsdl-org/SDL_ttf.git thirdparty/SDL_ttf
+# git clone --recurse-submodules https://github.com/libsdl-org/SDL_image.git thirdparty/SDL_image
 
 # mkdir build
 # cd build/
@@ -32,9 +33,10 @@ set(BUILD_SHARED_LIBS OFF)
 set(SDL_STATIC ON)
 
 # SDL vendored/
-add_subdirectory(vendored/SDL EXCLUDE_FROM_ALL)
-add_subdirectory(vendored/SDL_mixer EXCLUDE_FROM_ALL)
-add_subdirectory(vendored/SDL_ttf EXCLUDE_FROM_ALL)
+add_subdirectory(thirdparty/SDL EXCLUDE_FROM_ALL)
+# add_subdirectory(thirdparty/SDL_image EXCLUDE_FROM_ALL)
+add_subdirectory(thirdparty/SDL_mixer EXCLUDE_FROM_ALL)
+add_subdirectory(thirdparty/SDL_ttf EXCLUDE_FROM_ALL)
 
 include_directories(${PROJECT_SOURCE_DIR}/include)
 
